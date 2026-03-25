@@ -1,0 +1,6 @@
+model,train_accuracy,test_accuracy
+Logistic Regression,0.7142,0.7092
+Decision Tree,0.8375,0.7655
+KNN,0.8435,0.7205
+Naive Bayes,0.6665,0.6687
+Linear SVM,0.6923,0.6888
